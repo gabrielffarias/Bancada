@@ -1,5 +1,11 @@
 import { Viewer } from './viewer.js';
-import { PRINTERS, UPCOMING, SEVERITY } from '../data/index.js';
+import { PRINTERS as ALL_PRINTERS, UPCOMING as ALL_UPCOMING, SEVERITY } from '../data/index.js';
+
+// Modo por marca: ?marca=xerox mostra só os equipamentos dessa marca (útil pra apresentar a um fabricante)
+const BRAND = (new URLSearchParams(location.search).get('marca') || '').toLowerCase();
+const byBrand = (x) => !BRAND || x.brand.toLowerCase() === BRAND;
+const PRINTERS = ALL_PRINTERS.filter(byBrand).length ? ALL_PRINTERS.filter(byBrand) : ALL_PRINTERS;
+const UPCOMING = BRAND ? [] : ALL_UPCOMING;
 
 const $ = (s) => document.querySelector(s);
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

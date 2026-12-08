@@ -10,13 +10,10 @@ Feito com [Three.js](https://threejs.org), sem build: é HTML + ES modules puros
 
 | Equipamento | Códigos |
 |---|---|
-| Xerox VersaLink C405 | 092-318, 071-101, 077-909, 062-380, 116-321, 016-910 |
-| Kyocera ECOSYS M3655idn | C6000, C6020, C6030, C3100, MK (kit de manutenção) |
-| Canon imageRUNNER ADVANCE 4525i | E000-0001, E001-0000, E003-0000, E202, E010 |
-| Fujifilm Apeos | em breve |
+| Xerox VersaLink C602 | 092-318, 071-101, 077-909, 062-380, 116-321, 016-910 |
 
 Recursos:
-- busca por código em todas as marcas
+- busca por código de erro
 - passo a passo animado (abrir tampas, puxar gavetas, retirar fusor, toner, tambor…)
 - parafusos Phillips com rosca que giram e saem um por um antes de cada tampa ou peça
 - tela do painel da impressora mostra o código de erro selecionado
@@ -24,7 +21,7 @@ Recursos:
 - destaque da peça, rótulo com nome e part number
 - Raio-X (carcaça transparente) e vista explodida
 - toque/clique em qualquer peça para ver o nome
-- link direto para um código: `#kyocera-m3655idn--c6000` (pronto pra integrar com sistema de chamados/bilhetagem)
+- link direto para um código: `#xerox-versalink-c602--092-318` (pronto pra integrar com sistema de chamados/bilhetagem)
 - responsivo (feito para o celular do técnico na frente da máquina)
 
 ## Rodando local
@@ -116,8 +113,8 @@ Próximos passos:
 
 ## Fontes dos códigos
 
-Cada código tem a fonte linkada na interface (Xerox Support, listas públicas de códigos Kyocera e Canon). Os textos foram reescritos e resumidos; nenhum trecho de service manual foi copiado.
+Cada código tem a fonte linkada na interface (Xerox Support). Os códigos vêm da família VersaLink e devem ser validados no manual técnico da C602. Os textos foram reescritos e resumidos; nenhum trecho de service manual foi copiado.
 
 ## Licença
 
-[MIT](LICENSE). Xerox, VersaLink, Kyocera, ECOSYS, Canon, imageRUNNER, Fujifilm e Apeos são marcas de seus respectivos donos. Este projeto não tem vínculo com os fabricantes.
+[MIT](LICENSE). Xerox e VersaLink são marcas da Xerox Corporation. Este projeto não tem vínculo com os fabricantes.

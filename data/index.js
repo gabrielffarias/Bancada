@@ -1,14 +1,10 @@
-// Registro das impressoras. Para adicionar uma máquina, crie um arquivo em data/printers/ e importe aqui.
-import kyocera from './printers/kyocera-ecosys-m3655idn.js';
-import xerox from './printers/xerox-versalink-c405.js';
-import canon from './printers/canon-iradv-4525i.js';
+// Registro dos equipamentos. Para adicionar um modelo, crie um arquivo em data/printers/ e importe aqui.
+import xeroxC602 from './printers/xerox-versalink-c602.js';
 
-export const PRINTERS = [xerox, kyocera, canon];
+export const PRINTERS = [xeroxC602];
 
 // Aparecem na lista como "em breve"
-export const UPCOMING = [
-  { brand: 'Fujifilm', model: 'Apeos (série)', type: 'Aguardando modelo 3D' },
-];
+export const UPCOMING = [];
 
 export const SEVERITY = {
   operador: { label: 'Operador', hint: 'O próprio usuário resolve' },

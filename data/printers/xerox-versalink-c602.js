@@ -4,12 +4,12 @@ import { step as s } from '../step.js';
 const KB = (id) => `https://www.support.xerox.com/en-us/article/en/${id}`;
 
 export default {
-  id: 'xerox-versalink-c405',
+  id: 'xerox-versalink-c602',
   brand: 'Xerox',
-  model: 'VersaLink C405',
-  type: 'Multifuncional laser color A4 · 36 ppm',
+  model: 'VersaLink C602',
+  type: 'Multifuncional laser color A4',
   parts: mfp({
-    w: 4.33, d: 4.86, trays: 1, trayH: 0.72, engineH: 2.65, gap: 0.8, scanH: 0.62, adfH: 0.62,
+    w: 4.7, d: 5.2, trays: 2, trayH: 0.72, engineH: 2.9, gap: 0.85, scanH: 0.65, adfH: 0.68,
     shell: '#f1f1ef', shell2: '#dcdcd8', trim: '#2d3138', dark: '#22262c', handle: '#1f6fe0',
     colorToners: true,
   }),
